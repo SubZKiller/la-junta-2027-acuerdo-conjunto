@@ -13,6 +13,6 @@ Repositorio compartido para los **5 grupos (G1 a G5)** con la **presentación co
 |---:|---|---|---:|---|
 | 1 | **G1 — Operaciones de Planta** | Láminas 1, 2 y 3 | `COP 6,000 M` (`I4` + `I6`) | [G1_Operaciones.md](guiones/G1_Operaciones.md) |
 | 2 | **G5 — Logística y Cadena de Suministro** | Lámina 4 | `COP 2,400 M` (`I5`) | [G5_Logistica.md](guiones/G5_Logistica.md) |
-| 3 | **G3 — Calidad y Abastecimiento** | Lámina 5 (izq.) | `COP 600 M` (`I3` Fase 1) | [G3_Calidad.md](guiones/G3_Calidad.md) |
-| 4 | **G2 — Mantenimiento y Confiabilidad** | Lámina 5 (der.) | `COP 800 M` (`I1` + `I2` Fase 1) | [G2_Mantenimiento.md](guiones/G2_Mantenimiento.md) |
-| 5 | **G4 — Comercial y Clientes** | Láminas 6, 7 y 8 (Cierre) | `COP 200 M` (`I7` arranque) | [G4_Comercial.md](guiones/G4_Comercial.md) |
+| 3 | **G3 — Calidad y Abastecimiento** | Lámina 5 (izq.) | `COP 700 M` (`I3`) | [G3_Calidad.md](guiones/G3_Calidad.md) |
+| 4 | **G2 — Mantenimiento y Confiabilidad** | Lámina 5 (der.) | `COP 600 M` (`I1` parcial) | [G2_Mantenimiento.md](guiones/G2_Mantenimiento.md) |
+| 5 | **G4 — Comercial y Clientes** | Láminas 6, 7 y 8 (Cierre) | `COP 300 M` (`I7` arranque) | [G4_Comercial.md](guiones/G4_Comercial.md) |
